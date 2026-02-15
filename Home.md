@@ -44,8 +44,10 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 
 | Shreyansh Dhanani | Pratham Modi | Bhargav Kakadiya | Jay Kakadiya |
 | :---: | :---: | :---: | :---: |
-| ![Member 1](https://github.com/user-attachments/assets/e78be888-b8a5-4901-9648-d3b2d5e63f6b) | ![Member 2](https://github.com/user-attachments/assets/2f9db643-8de2-484e-ae22-d7015f42df1a) | ![Member 3](https://github.com/user-attachments/assets/2fa3837c-bb2a-4493-afa7-713c829d5f8f) | ![Member 4](https://github.com/user-attachments/assets/a43d0265-77ba-40d9-bb63-0e178f356dc7) |
+| ![Member 1](https://github.com/user-attachments/assets/e78be888-b8a5-4901-9648-d3b2d5e63f6b) | ![Member 2](https://github.com/user-attachments/assets/2f9db643-8de2-484e-ae22-d7015f42df1a) | ![Member 3](https://github.com/user-attachments/assets/9c28d246-ec7b-49bb-afe9-d8bce0d8c92e)| ![Member 4](https://github.com/user-attachments/assets/a43d0265-77ba-40d9-bb63-0e178f356dc7) |
 | Full Stack Developer | Backend Specialist | Frontend Developer | UI/UX Designer |
+| sd65267n@pace.edu | pm98920n@pace.edu | bk08720n@pace.edu | jk96561n@pace.edu |
+
 
 ---
 
