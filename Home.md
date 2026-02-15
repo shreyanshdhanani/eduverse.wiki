@@ -50,8 +50,19 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 ---
 
 
-Sprint 0 Presentation 
+---
 
+## Project Documentation
+
+Access the comprehensive project reports and presentation materials below:
+
+| Milestone | Document Description | Format |
+| :--- | :--- | :---: |
+| **Sprint 0** | [Project Scope & Description](https://github.com/shreyanshdhanani/eduverse/blob/main/Project_Description.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+| **Sprint 0** | [Sprint 0 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20(Sprint%200)%20Presentation.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+| **Sprint 0** | [Sprint 0 Technical Presentation video](link) | ![VIDEO](https://img.shields.io/badge/View-Video-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+
+---
 
 
 
