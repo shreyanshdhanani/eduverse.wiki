@@ -78,7 +78,8 @@ Access the comprehensive project reports and presentation materials below:
 
 ##       Architecture Diagram
 
-(url)
+![Architecture Diagram](https://github.com/user-attachments/assets/ca501dbe-130d-48b0-a617-c3d3bcb6a5bb)
+
 
 
 
