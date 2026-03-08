@@ -63,11 +63,23 @@ Access the comprehensive project reports and presentation materials below:
 | **Sprint 0** | [Project Scope & Description](https://github.com/shreyanshdhanani/eduverse/blob/main/Project_Description.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
 | **Sprint 0** | [Sprint 0 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE(Sprint%20-0)%20Presentation.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
 | **Sprint 0** | [Sprint 0 Technical Presentation video](link) | ![VIDEO](https://img.shields.io/badge/View-Video-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+| **Sprint 1** | [Project Scope & Description](https://github.com/shreyanshdhanani/eduverse/blob/main/Project_Description.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+| **Sprint 1** | [Sprint 0 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE(Sprint%20-0)%20Presentation.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+| **Sprint 1** | [Sprint 0 Technical Presentation video](link) | ![VIDEO](https://img.shields.io/badge/View-Video-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
 
 ---
 
 
 
+## Sprint Burndown Charts and Completed Tasks
+* Sprint 1 Completed Tasks
+* Sprint 2 Burndown Chart and Completed Tasks|
+
+##       Team working agreement
+
+##       Architecture Diagram
+
+(url)
 
 
 
@@ -75,11 +87,6 @@ Access the comprehensive project reports and presentation materials below:
 
 
 
-
-## Future Enhancements
-* **AI-Based Course Recommendations:** Personalized learning experiences based on student behavior.
-* **Mobile App Development:** Expanding accessibility via dedicated iOS and Android applications.
-* **Blockchain-Based Verification:** Tamper-proof digital certificates to ensure authenticity.
 
 ---
 *Developed as part of the academic curriculum at Pace University.*
