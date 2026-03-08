@@ -74,7 +74,12 @@ Access the comprehensive project reports and presentation materials below:
 * Sprint 1 Completed Tasks
 * Sprint 2 Burndown Chart and Completed Tasks|
 
-##       Team working agreement
+##       Team Working agreement
+| Document Description | 
+| :--- |
+| [Team Agreement Document](https://github.com/shreyanshdhanani/eduverse/blob/main/Project_Description.pdf) | ![PDF](https://img.shields.io/badge/View-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) |
+---
+
 
 ##       Architecture Diagram
 
