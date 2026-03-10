@@ -278,7 +278,6 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 - [Alex Rivera - Course Provider](#3-the-course-provider--alex-rivera)
 
 ### User Stories
-- [Complete Product Backlog](#product-backlog)
 - [Sprint 1 Completed Stories](#sprint-1-completed-tasks)
 - [Sprint 2 Planned Stories](#sprint-2-planned-stories)
 
