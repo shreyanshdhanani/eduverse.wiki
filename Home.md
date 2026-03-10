@@ -141,7 +141,7 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 | Item | Link |
 | :--- | :--- |
 | **Presentation Video** | [Sprint 1 Presentation Video](link) |
-| **Presentation Slides** | [Sprint 1 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE_Sprint1_Presentation.pdf) |
+| **Presentation Slides** | [Sprint 1 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20-%20Sprint1%20Presentation.pdf) |
 | **Prototype** | [Interactive Prototype](link) |
 | **Live Demo** | [Application Demo](link) |
 
@@ -300,7 +300,7 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 | **Wiki Home** | [https://github.com/shreyanshdhanani/eduverse/wiki](https://github.com/shreyanshdhanani/eduverse/wiki) |
 | **Live Application** | [Coming Soon] |
 | **Sprint 0 Presentation** | [View PDF](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE(Sprint%20-0)%20Presentation.pdf) |
-| **Sprint 1 Presentation** | [View PDF](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE_Sprint1_Presentation.pdf) |
+| **Sprint 1 Presentation** | [View PDF](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20-%20Sprint1%20Presentation.pdf) |
 
 ---
 
