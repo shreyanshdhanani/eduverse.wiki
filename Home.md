@@ -70,32 +70,15 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 
 ---
 
-## Minimum Viable Product (MVP)
 
-The Minimum Viable Product (MVP) of Eduverse represents the first working version of the platform that includes the essential features required to deliver value to users:
-
-- **User Authentication & Role Management:** Secure registration and login system with Role-Based Access Control (RBAC) managing different user roles (Student, Course Provider, University Admin, Super Admin)
-- **Course Creation & Management:** Course providers can create and upload courses with details such as title, description, price, lessons, and learning materials (videos, PDFs)
-- **Course Enrollment & Learning Access:** Students can browse available courses, enroll in them, and access learning materials
-- **Quiz & Assessment System:** Students can complete quizzes and assessments within courses
-- **Certificate Generation:** Students receive digital certificates upon successful course completion
-- **Admin Dashboard & Platform Management:** Super Admin can manage users, courses, and universities while monitoring platform activity
-
----
 
 ## Diagrams
 
 ### Architecture Diagram
 ![Architecture Diagram](https://github.com/user-attachments/assets/ca501dbe-130d-48b0-a617-c3d3bcb6a5bb)
 
-### Use Case Diagram
-![Use Case Diagram](https://github.com/user-attachments/assets/4f0309e9-5c2d-4294-8217-ded26f8f7a43)
 
-### ER Diagram
-![ER Diagram](https://github.com/user-attachments/assets/6f7d76a6-6f5d-4ab0-8dae-861732f77850)
 
-### Sequence Diagram - Course Enrollment
-![Sequence Diagram](https://github.com/user-attachments/assets/8a3b2c1d-4e5f-6a7b-8c9d-0e1f2a3b4c5d)
 
 ---
 
@@ -164,40 +147,6 @@ The Minimum Viable Product (MVP) of Eduverse represents the first working versio
 
 ---
 
-## Sprint Backlogs
-
-### Product Backlog
-| Module ID | Module | User Story | Story Points | Priority |
-| :---: | :--- | :--- | :---: | :---: |
-| PF-01 | Project Foundation | As a team, we need to define the project objective, scope, and core components. | 2 | High |
-| PF-02 | Project Foundation | As a team, we need to learn and finalize the technology stack (ReactJS, NestJS, PostgreSQL). | 10 | High |
-| PF-03 | Project Foundation | As a developer, I need to design and set up the database schema. | 2 | High |
-| PF-04 | Project Foundation | As a developer, I need to define the core modules of the application. | 2 | High |
-| MD-01 | Model Design | As a developer, I need to develop the core data models for the application. | 5 | High |
-| MD-02 | Model Design | As a developer, I need to test the data models for integrity and performance. | 5 | Medium |
-| UI-01 | User Interface | As a UI/UX designer, I need to design a user-friendly interface for all user roles. | 10 | High |
-| AA-01 | Authentication | As a user, I want to register for an account with my role. | 5 | High |
-| AA-02 | Authentication | As a registered user, I want to log in securely to the platform. | 5 | High |
-| AA-03 | Authentication | As a user, I want to manage my profile and update details. | 5 | Medium |
-| CM-01 | Course Management | As a course provider, I want to create courses and upload multimedia content. | 10 | High |
-| CM-02 | Course Management | As a course provider, I want to set prices and manage course availability. | 8 | High |
-| CM-03 | Course Management | As a course provider, I want to view student enrollments. | 3 | Medium |
-| CD-01 | Course Discovery | As a student, I want to search for and browse available courses. | 3 | High |
-| CD-02 | Course Discovery | As a student, I want to view detailed course information before enrolling. | 3 | High |
-| LE-01 | Learning Experience | As a student, I want to enroll in courses and access all materials. | 5 | High |
-| LE-02 | Learning Experience | As a student, I want to take quizzes and assessments. | 5 | High |
-| LE-03 | Learning Experience | As a course provider, I want to auto-generate quizzes using AI. | 8 | Medium |
-| LE-04 | Learning Experience | As a student, I want to receive certificates upon completion. | 2 | High |
-| LE-05 | Learning Experience | As a student, I want to provide feedback and rate courses. | 5 | Low |
-| UM-01 | University Management | As a university admin, I want to purchase course plans. | 5 | High |
-| UM-02 | University Management | As a university admin, I want to assign courses to students. | 5 | High |
-| AI-01 | AI Features | As a student, I want an AI chatbot for instant answers. | 8 | Medium |
-| SA-01 | Super Admin | As a super admin, I want to manage all users. | 5 | High |
-| SA-02 | Super Admin | As a super admin, I need to approve new providers/universities. | 5 | High |
-| SA-03 | Super Admin | As a super admin, I want analytics on usage and revenue. | 5 | Medium |
-| PAY-01 | Payments | As a user, I want to securely purchase courses. | 8 | High |
-| PA-01 | Provider Analytics | As a course provider, I want to analyze engagement and sales. | 5 | Medium |
-| SYS-01 | System & Compliance | As a developer, I need to ensure data protection compliance. | 5 | High |
 
 ### Sprint 1 Completed Tasks
 | Task ID | Module | User Story | Story Points | Status |
@@ -227,13 +176,15 @@ The Minimum Viable Product (MVP) of Eduverse represents the first working versio
 ## Sprint Burndown Charts and Metrics
 
 ### Sprint 1 Burndown Chart
-![Sprint 1 Burndown Chart](https://github.com/user-attachments/assets/9b8a7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d)
+![Sprint 1 Burndown Chart](https://github.com/user-attachments/assets/6c97d699-fcec-4e1a-b964-5476c3d9f9c4)
 
 ### Sprint 1 Velocity Chart
-![Sprint 1 Velocity](https://github.com/user-attachments/assets/1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d)
+![Sprint 1 Velocity](https://github.com/user-attachments/assets/fff54b7c-e9a6-4689-8851-f63e0385547b)
+
 
 ### Sprint 1 Completed/Committed Ratio
-![Sprint 1 Completion Ratio](https://github.com/user-attachments/assets/2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e)
+![Sprint 1 Completion Ratio](https://github.com/user-attachments/assets/4b65d392-202c-4b77-a824-99fe3877d78e)
+
 
 **Sprint 1 Metrics Summary:**
 - **Total Committed Story Points:** 44
@@ -243,58 +194,7 @@ The Minimum Viable Product (MVP) of Eduverse represents the first working versio
 
 ---
 
-## Sprint 1 Retrospective
 
-Based on professor feedback from Sprint 0, we focused on making our retrospective more specific to actual sprint work with measurable goals tied to the backlog.
-
-**What Went Well:**
-- Successful implementation of authentication system with role-based registration
-- Course creation and management features fully functional
-- Team collaboration and communication were strong
-- All committed stories were completed on time
-
-**Challenges Faced:**
-- Initial learning curve with NestJS framework
-- Integration of multimedia content upload required additional testing
-- Database schema optimization needed refinement
-
-**Improvements for Next Sprint:**
-- More detailed task breakdown for complex stories
-- Earlier start on payment gateway integration research
-- Enhanced testing strategy for quiz and assessment features
-
----
-
-## Application Screenshots (Sprint 1 Demo)
-
-### User Homepage
-![User Homepage](https://github.com/user-attachments/assets/3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f)
-
-### User Registration
-![User Registration](https://github.com/user-attachments/assets/4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a)
-
-### User Login
-![User Login](https://github.com/user-attachments/assets/5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b)
-
-### University Registration
-![University Registration](https://github.com/user-attachments/assets/6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9a0b1c)
-
-### University Login
-![University Login](https://github.com/user-attachments/assets/7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d)
-
-### Course Provider Registration
-![Course Provider Registration](https://github.com/user-attachments/assets/8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e)
-
-### Course Provider Dashboard
-![Course Provider Dashboard](https://github.com/user-attachments/assets/9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f)
-
-### Course Provider - Upload Course
-![Upload Course](https://github.com/user-attachments/assets/0d1e2f3a-4b5c-6d7e-8f9a-0b1c2d3e4f5a)
-
-### User Course Dynamic View
-![Course Dynamic View](https://github.com/user-attachments/assets/1e2f3a4b-5c6d-7e8f-9a0b-1c2d3e4f5a6b)
-
----
 
 ## User Stories and Acceptance Criteria
 
@@ -367,29 +267,6 @@ Based on professor feedback from Sprint 0, we focused on making our retrospectiv
 | :--- | :--- |
 | **Team Working Agreement** | [View Team Agreement Document](https://github.com/shreyanshdhanani/eduverse/blob/main/Team_Working_Agreement.pdf) |
 
-### Meeting Schedule
-- **Daily Stand-up:** 30 minutes via video/voice call (10:00 AM, Monday-Friday)
-- **Sprint Planning:** Every Monday, 45 minutes to 1 hour
-- **Sprint Review/Retrospective:** Every Friday, 45 minutes
-- **Ad-hoc Meetings:** Scheduled as needed via mutual agreement
-
-### Task Commitment & Deadlines
-- All tasks assigned during sprint planning must be updated on the project board within 24 hours
-- Tasks should be updated with status (To Do, In Progress, Blocked, Done) daily
-- If a deadline cannot be met, communicate at least 24 hours in advance
-
-### Work Distribution
-- Work is distributed based on role responsibilities and individual capacity
-- All members commit to equal contribution and shared ownership
-- Code reviews are mandatory before merging to main branch
-- Documentation is part of "done" for every task
-
-### Communication Protocols
-- **Primary Channel:** WhatsApp group (urgent matters)
-- **Secondary Channel:** GitHub Issues (task-specific discussions)
-- **Response Time:** Within 4 hours during working hours (10:00 AM - 7:00 PM)
-- **File Sharing:** Google Drive for documents, GitHub for code
-- All major decisions must be documented in writing
 
 ---
 
