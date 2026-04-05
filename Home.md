@@ -142,9 +142,14 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 | :--- | :--- |
 | **Presentation Video** | [Sprint 1 Presentation Video](link) |
 | **Presentation Slides** | [Sprint 1 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20-%20Sprint1%20Presentation.pdf) |
-| **Prototype** | [Interactive Prototype](link) |
 | **Live Demo** | [Application Demo](link) |
 
+#### Deliverable 3 (Sprint 2)
+| Item | Link |
+| :--- | :--- |
+| **Presentation Video** | [Sprint 2 Presentation Video](link) |
+| **Presentation Slides** | [Sprint 2 Technical Presentation](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20-%20Sprint1%20Presentation.pdf) |
+| **Live Demo** | [Application Demo](link) |
 ---
 
 
@@ -160,18 +165,31 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 | CD-02 | Course Discovery | As a student, I want to view detailed information about a course before enrolling. | 3 | ✅ Completed |
 | LE-01 | Learning Experience | As a student, I want to enroll in a course and access all its lessons and materials. | 5 | ✅ Completed |
 
-### Sprint 2 Planned Stories
-| Task ID | Module | User Story | Story Points | Priority |
+### Sprint 2 Completed Tasks
+| Task ID | Module | User Story | Story Points | Status |
 | :---: | :--- | :--- | :---: | :---: |
-| LE-02 | Learning Experience | As a student, I want to take quizzes and complete assessments within a course. | 5 | High |
-| LE-04 | Learning Experience | As a student, I want to receive a certificate upon successfully completing a course. | 5 | High |
-| LE-05 | Learning Experience | As a student, I want to provide feedback and rate the courses I have completed. | 5 | Medium |
-| UM-01 | University Management | As a university admin, I want to browse and purchase course plans for my institution. | 10 | High |
-| UM-02 | University Management | As a university admin, I want to assign purchased course plans to specific students. | 8 | High |
-| CM-03 | Course Management | As a course provider, I want to view and manage student enrollments for my courses. | 3 | High |
-| PAY-01 | Payments | As a user, I want to securely purchase courses or university plans using a payment gateway. | 3 | High |
+| LE-02 | Learning Experience | As a student, I want to take quizzes and complete assessments within a course. | 5 | ✅ Completed |
+| LE-04 | Learning Experience | As a student, I want to receive a certificate upon successfully completing a course. | 5 | ✅ Completed |
+| LE-05 | Learning Experience | As a student, I want to provide feedback and rate the courses I have completed. | 5 | ✅ Completed |
+| UM-01 | University Management | As a university admin, I want to browse and purchase course plans for my institution. | 10 | ✅ Completed |
+| UM-02 | University Management | As a university admin, I want to assign purchased course plans to specific students. | 8 | ✅ Completed |
+| CM-03 | Course Management | As a course provider, I want to view and manage student enrollments for my courses. | 3 | ✅ Completed |
+| PAY-01 | Payments | As a user, I want to securely purchase courses or university plans using a payment gateway. | 3 | ✅ Completed |
 
 ---
+### Sprint 3 Planned Stories
+| Task ID | Module | User Story | Story Points | Priority |
+| :---: | :--- | :--- | :---: | :---: |
+| AI-01 | AI-Powered Features | New: AI Chatbot Assistant As a student, I want to interact with an AI-powered chatbot to get instant answers to my questions.| 8 | Medium|
+| AI-02 | AI-Powered Features | New: AI Quiz Generator As a course provider, I want to automatically generate quizzes based on my course content using AI. | 8 | Medium|
+| SA-01  | Super Admin | As a super admin, I want to manage all users (students, universities, providers) on the platform. | 5 | High |
+| SA-02 | Super Admin | As a super admin, I need to approve new course providers and university registrations. | 5 | High |
+| SA-03 | Super Admin | As a super admin, I want to view detailed analytics on platform usage, revenue, and course performance. | 5 | Medium |
+| PA-01 | Provider Analytics | As a course provider, I want to analyze student engagement, sales, and course ratings. | 5 | Medium |
+| SYS-01 | System & Compliance| As a developer, I need to ensure the platform adheres to data protection policies and educational standards. | 5 | High |
+
+---
+
 
 ## Sprint Burndown Charts and Metrics
 
@@ -279,7 +297,8 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 
 ### User Stories
 - [Sprint 1 Completed Stories](#sprint-1-completed-tasks)
-- [Sprint 2 Planned Stories](#sprint-2-planned-stories)
+- [Sprint 2 Completed Stories](#sprint-2-completed-tasks)
+- [Sprint 3 Planned Stories](#sprint-3-planned-stories)
 
 ### Acceptance Criteria
 - [AA-01: User Registration](#aa-01-user-registration)
@@ -301,6 +320,8 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 | **Live Application** | [Coming Soon] |
 | **Sprint 0 Presentation** | [View PDF](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE(Sprint%20-0)%20Presentation.pdf) |
 | **Sprint 1 Presentation** | [View PDF](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20-%20Sprint1%20Presentation.pdf) |
+| **Sprint 2 Presentation** | [View PDF](https://github.com/shreyanshdhanani/eduverse/blob/main/EDUVERSE%20-%20Sprint1%20Presentation.pdf) |
+
 
 ---
 
