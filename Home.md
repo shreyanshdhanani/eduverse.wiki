@@ -253,7 +253,6 @@ Eduverse employs a Role-Based Access Control (RBAC) system to ensure secure and 
 | Payment Gateway | ![Payment](https://github.com/user-attachments/assets/placeholder-payment) |
 | Payment Success | ![Payment Done](https://github.com/user-attachments/assets/placeholder-payment-done) |
 
-> 📝 *Note: Replace placeholder image URLs with actual screenshots from your application.*
 
 ---
 
